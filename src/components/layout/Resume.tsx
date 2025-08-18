@@ -24,25 +24,25 @@ export default function Resume() {
             border: theme === "dark" ? "1px solid #333" : "1px solid #ddd",
           }}
         >
-          <CardContent className="flex flex-col md:flex-row justify-center gap-8 py-12">
+          <CardContent className="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 py-12">
             {/* View CV Button with Medium Dialog */}
             <Dialog>
               <DialogTrigger asChild>
                 <Button
-                  className={`flex items-center gap-2 px-10 py-5 text-lg font-semibold rounded-lg shadow-md transition 
+                  className={`flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
                   ${theme === "dark" ? "bg-white/10 text-white hover:opacity-90" : "bg-gray-100 text-black hover:opacity-90"}`}
                 >
                   View CV
-                  <Eye className="w-6 h-6" />
+                  <Eye className="w-5 sm:w-6 h-5 sm:h-6" />
                 </Button>
               </DialogTrigger>
 
               {/* Medium width dialog */}
-              <DialogContent className="sm:max-w-2xl w-full p-4 border-none bg-transparent shadow-none">
+              <DialogContent className="w-full sm:max-w-2xl p-2 sm:p-4 border-none bg-transparent shadow-none">
                 <embed
                   src={resumeUrl}
                   type="application/pdf"
-                  className="w-full h-[800px] rounded-md"
+                  className="w-full h-[400px] sm:h-[800px] rounded-md"
                 />
               </DialogContent>
             </Dialog>
@@ -55,11 +55,11 @@ export default function Resume() {
               rel="noopener noreferrer"
             >
               <Button
-                className={`flex items-center gap-2 px-10 py-5 text-lg font-semibold rounded-lg shadow-md transition 
+                className={`flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
                 ${theme === "dark" ? "bg-white/10 text-white hover:opacity-90" : "bg-gray-100 text-black hover:opacity-90"}`}
               >
                 Download CV
-                <Download className="w-6 h-6" />
+                <Download className="w-5 sm:w-6 h-5 sm:h-6" />
               </Button>
             </a>
           </CardContent>
