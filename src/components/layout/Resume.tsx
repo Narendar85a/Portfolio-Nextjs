@@ -29,7 +29,7 @@ export default function Resume() {
             <Dialog>
               <DialogTrigger asChild>
                 <Button
-                  className={`flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
+                  className={`cursor-pointer flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
                   ${theme === "dark" ? "bg-white/10 text-white hover:opacity-90" : "bg-gray-100 text-black hover:opacity-90"}`}
                 >
                   View CV
@@ -58,7 +58,7 @@ export default function Resume() {
               rel="noopener noreferrer"
             >
               <Button
-                className={`flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
+                className={`cursor-pointer flex items-center gap-2 px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold rounded-lg shadow-md transition 
                 ${theme === "dark" ? "bg-white/10 text-white hover:opacity-90" : "bg-gray-100 text-black hover:opacity-90"}`}
               >
                 Download CV

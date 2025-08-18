@@ -72,7 +72,7 @@ export default function Contact({ email, phone }: { email: string; phone: string
             <div className="flex justify-center lg:justify-start">
               <Dialog open={open} onOpenChange={setOpen}>
                 <DialogTrigger asChild>
-                  <Button className="text-white bg-gray-900 dark:bg-white dark:text-gray-900 inline-flex items-center px-6 h-12 rounded-xl gap-2 w-full sm:w-auto border border-gray-900 dark:border-white hover:scale-105 transition-transform">
+                  <Button className="cursor-pointer text-white bg-gray-900 dark:bg-white dark:text-gray-900 inline-flex items-center px-6 h-12 rounded-xl gap-2 w-full sm:w-auto border border-gray-900 dark:border-white hover:scale-105 transition-transform">
                     <span className="font-semibold">Contact Me</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </Button>
