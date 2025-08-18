@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTrigger, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Eye, Download } from "lucide-react";
 import { SectionHeader } from "../sections/SectionHeader";
 import { useTheme } from "next-themes";
@@ -25,7 +25,7 @@ export default function Resume() {
           }}
         >
           <CardContent className="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 py-12">
-            {/* View CV Button with Medium Dialog */}
+            {/* View CV Button with borderless Dialog */}
             <Dialog>
               <DialogTrigger asChild>
                 <Button
@@ -37,12 +37,15 @@ export default function Resume() {
                 </Button>
               </DialogTrigger>
 
-              {/* Medium width dialog */}
-              <DialogContent className="w-full sm:max-w-2xl p-2 sm:p-4 border-none bg-transparent shadow-none">
+              {/* Borderless dialog for A4 preview */}
+              <DialogContent className="sm:max-w-[768px] w-full p-4 border-none shadow-lg">
+                <DialogHeader>
+                  <DialogTitle>My Resume</DialogTitle>
+                </DialogHeader>
                 <embed
                   src={resumeUrl}
                   type="application/pdf"
-                  className="w-full h-[400px] sm:h-[800px] rounded-md"
+                  className="w-full h-[800px] sm:h-[900px] rounded-md"
                 />
               </DialogContent>
             </Dialog>

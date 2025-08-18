@@ -20,9 +20,11 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
+import { useTheme } from "next-themes";
 
 export default function Contact({ email, phone }: { email: string; phone: string }) {
   const [open, setOpen] = useState(false);
+  const { theme } = useTheme();
 
   return (
     <div className="py-16 pt-12 lg:py-24 lg:pt-20">
@@ -76,7 +78,12 @@ export default function Contact({ email, phone }: { email: string; phone: string
                   </Button>
                 </DialogTrigger>
 
-                <DialogContent className="!max-w-sm w-full bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 p-6 rounded-xl shadow-lg">
+                {/* Scrollable dialog */}
+                <DialogContent
+                  className={`sm:max-w-[425px] w-full p-6 rounded-xl shadow-lg max-h-[90vh] overflow-y-auto ${
+                    theme === "dark" ? "bg-gray-900 text-gray-100" : "bg-white text-gray-900"
+                  }`}
+                >
                   <DialogHeader>
                     <DialogTitle className="text-xl font-semibold mb-4">
                       Send a Message
@@ -84,7 +91,7 @@ export default function Contact({ email, phone }: { email: string; phone: string
                   </DialogHeader>
 
                   <form
-                    action="https://formsubmit.co/krushikbairaboina14@gmail.com"
+                    action="https://formsubmit.co/narendar8510@gmail.com"
                     method="POST"
                     className="space-y-3"
                   >
@@ -132,15 +139,16 @@ export default function Contact({ email, phone }: { email: string; phone: string
                         id="message"
                         name="message"
                         placeholder="Message"
-                        rows={3}
+                        rows={6}
                         required
-                        className="w-full"
+                        className="w-100%"
                       />
                     </div>
 
                     <Button
                       type="submit"
-                      className="w-full bg-gray-900 text-white dark:bg-white dark:text-gray-900 hover:scale-105 transition-transform"
+                      variant="outline"
+                      className="w-full hover:scale-105 transition-transform"
                     >
                       Send Message
                     </Button>

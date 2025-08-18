@@ -18,7 +18,7 @@ export default function Hero() {
             transition={{ duration: 0.8 }}
             className="flex-1 text-center md:text-left"
           >
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold flex items-center gap-4 justify-center md:justify-start text-foreground dark:text-foreground">
+            <h1 className="text-[2rem] sm:text-6xl md:text-5xl font-extrabold flex items-center gap-4 justify-center md:justify-start text-foreground dark:text-foreground">
               HI THERE!{" "}
               <motion.span
                 className="inline-block"
@@ -29,7 +29,7 @@ export default function Hero() {
               </motion.span>
             </h1>
 
-            <p className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary dark:text-primary leading-tight">
+            <p className="mt-6 text-[1rem] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary dark:text-primary leading-tight">
               <Typewriter
                 words={["I'M NARENDAR BANOTHU", "FRONTEND DEVELOPER"]}
                 loop={true}
