@@ -101,7 +101,6 @@ export default function Projects() {
               }}
             >
               <div className="lg:grid lg:grid-cols-2 lg:gap-16">
-                {/* Left Side: Text Content */}
                 <div className="lg:pb-16 flex flex-col justify-between">
                   <div>
                     <div className="bg-gradient-to-r from-emerald-300 to-sky-400 inline-flex gap-2 font-bold uppercase tracking-widest text-sm text-transparent bg-clip-text">
@@ -152,7 +151,6 @@ export default function Projects() {
                   </ul>
                 </div>
 
-                {/* Right Side: Image */}
                 <div
                   className={`relative mt-8 md:mt-0 lg:mt-0 ${
                     theme === "dark" ? "shadow-lg shadow-white/10 rounded-lg" : "shadow-lg shadow-black/10 rounded-lg"

@@ -10,9 +10,7 @@ export default function Hero() {
   return (
     <main className="flex flex-col items-center justify-center bg-background">
       <section className="flex flex-col items-center justify-center min-h-screen w-full px-4 sm:px-6 md:px-8 pt-8 md:pt-12">
-        {/* Main Hero Row */}
         <div className="container mx-auto flex flex-col md:flex-row items-center justify-center md:gap-4 gap-8">
-          {/* Left Content */}
           <div>
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -44,7 +42,6 @@ export default function Hero() {
             </p>
           </motion.div>
           </div>
-          {/* Right Image */}
           <div className="flex justify-center md:justify-start">
             <Image
               src={ImageAi}
@@ -57,7 +54,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Introduction & What I Do */}
         <div className="max-w-4xl mx-auto text-center md:text-left space-y-5 mt-8 md:mt-12 px-4 sm:px-0">
           <SectionHeader eyebrow="let me introduce my self" />
           <p className="text-base sm:text-lg leading-relaxed">

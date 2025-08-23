@@ -25,7 +25,6 @@ export default function Resume() {
           }}
         >
           <CardContent className="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 py-12">
-            {/* View CV Button with borderless Dialog */}
             <Dialog>
               <DialogTrigger asChild>
                 <Button
@@ -37,7 +36,6 @@ export default function Resume() {
                 </Button>
               </DialogTrigger>
 
-              {/* Borderless dialog for A4 preview */}
               <DialogContent className="sm:max-w-[768px] w-full p-4 border-none shadow-lg">
                 <DialogHeader>
                   <DialogTitle>My Resume</DialogTitle>
@@ -50,7 +48,6 @@ export default function Resume() {
               </DialogContent>
             </Dialog>
 
-            {/* Download CV */}
             <a
               href={resumeUrl}
               download="NarendarResume.pdf"
