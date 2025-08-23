@@ -19,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Provider>
           <MagicalBackground />
           <Header />
-          <main className="flex-1 container mx-auto px-4 py-6 relative z-10">
+          <main className="flex-1 container mx-auto px-4 py-6 pt-20 relative z-10">
             {children}
           </main>
           <Footer
