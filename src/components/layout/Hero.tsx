@@ -62,7 +62,7 @@ export default function Hero() {
             I fell in love with programming and I have at least learnt something, I think… 🤷‍♂️
           </p>
           <p className="text-base sm:text-lg leading-relaxed">
-            My field of Interest's are building new Web Technologies and Products and <br className="hidden sm:inline" />
+            {`My field of Interest's are building new Web Technologies and Products and`} <br className="hidden sm:inline" />
             also in areas related to <strong>ReactJs, JavaScript, NextJs.</strong>
           </p>
           <p className="text-base sm:text-lg leading-relaxed">

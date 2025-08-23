@@ -22,7 +22,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 
-export default function Contact({ email, phone }: { email: string; phone: string }) {
+export default function Contact({ email, phone }: { email?: string; phone?: string }) {
   const [open, setOpen] = useState(false);
   const { theme } = useTheme();
 
@@ -39,10 +39,10 @@ export default function Contact({ email, phone }: { email: string; phone: string
             {/* Left side: text + cards */}
             <div className="flex-1 space-y-6">
               <h2 className="font-serif text-2xl sm:text-3xl font-bold">
-                Let’s create something amazing together
+                {`Let’s create something amazing together`}
               </h2>
               <p className="text-sm sm:text-base">
-                Ready to bring your next project to life? Let's connect and discuss how I can help you.
+                {`Ready to bring your next project to life? Let's connect and discuss how I can help you.`}
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">

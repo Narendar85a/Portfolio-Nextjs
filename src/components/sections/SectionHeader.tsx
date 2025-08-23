@@ -3,9 +3,9 @@ export const SectionHeader = ({
   eyebrow,
   description,
 }: {
-  title: string;
+  title?: string;
   eyebrow: string;
-  description: string;
+  description?: string;
 }) => {
   return (
     <>
