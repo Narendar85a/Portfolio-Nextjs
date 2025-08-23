@@ -36,7 +36,6 @@ export default function Contact({ email, phone }: { email?: string; phone?: stri
           ></div>
 
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-center">
-            {/* Left side: text + cards */}
             <div className="flex-1 space-y-6">
               <h2 className="font-serif text-2xl sm:text-3xl font-bold">
                 {`Let’s create something amazing together`}
@@ -68,7 +67,6 @@ export default function Contact({ email, phone }: { email?: string; phone?: stri
               </div>
             </div>
 
-            {/* Right side: Contact button */}
             <div className="flex justify-center lg:justify-start">
               <Dialog open={open} onOpenChange={setOpen}>
                 <DialogTrigger asChild>
@@ -78,7 +76,6 @@ export default function Contact({ email, phone }: { email?: string; phone?: stri
                   </Button>
                 </DialogTrigger>
 
-                {/* Scrollable dialog */}
                 <DialogContent
                   className={`sm:max-w-[425px] w-full p-6 rounded-xl shadow-lg max-h-[90vh] overflow-y-auto ${
                     theme === "dark" ? "bg-gray-900 text-gray-100" : "bg-white text-gray-900"

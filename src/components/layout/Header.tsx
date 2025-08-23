@@ -20,7 +20,6 @@ export function Header() {
       }}
     >
       <div className="flex items-center justify-between px-4 sm:px-6 h-16 max-w-7xl mx-auto">
-        {/* Logo */}
         <Link
           href="/"
           className={`font-bold text-lg sm:text-xl ${
@@ -30,7 +29,6 @@ export function Header() {
           NB.
         </Link>
 
-        {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-3 px-4 py-1.5 rounded-full shadow-md">
           <Link href="/" className="flex items-center gap-1 px-3 py-1.5 hover:text-sky-500">
             <Home className="w-4 h-4" /> Home
@@ -53,7 +51,6 @@ export function Header() {
           <ThemeToggle />
         </nav>
 
-        {/* Mobile Menu Button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="md:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700"
@@ -62,7 +59,6 @@ export function Header() {
         </button>
       </div>
 
-      {/* Mobile Dropdown */}
       <div
         className={`md:hidden transition-all duration-300 overflow-hidden ${
           menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"

@@ -10,40 +10,34 @@ import Footer from "@/components/layout/Footer";
 export default function Home() {
   return (
     <main className="flex flex-col w-full min-h-screen">
-      {/* Header */}
       <header className="w-full">
         <Header />
       </header>
 
-      {/* Hero */}
       <section className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Hero />
         </div>
       </section>
 
-      {/* Projects */}
       <section id="projects" className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Projects />
         </div>
       </section>
 
-      {/* Skills */}
       <section id="skills" className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Skills />
         </div>
       </section>
 
-      {/* Resume */}
       <section id="resume" className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Resume />
         </div>
       </section>
 
-      {/* Contact */}
       <section id="contact" className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Contact 
@@ -53,14 +47,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Hobbies */}
       <section className="w-full flex justify-center px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl w-full text-center">
           <Hobbies />
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="w-full">
         <Footer
           linkedin="https://www.linkedin.com/in/narendar-banothu-897992260/"
