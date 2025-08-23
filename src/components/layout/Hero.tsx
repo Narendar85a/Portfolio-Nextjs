@@ -9,16 +9,18 @@ import { SectionHeader } from "../sections/SectionHeader";
 export default function Hero() {
   return (
     <main className="flex flex-col items-center justify-center bg-background">
-      <section className="flex flex-col items-center justify-center min-h-screen w-full px-4 sm:px-6 md:px-8 pt-16 md:pt-20">
-        <div className="container mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-16 lg:gap-20">
+      <section className="flex flex-col items-center justify-center min-h-screen w-full px-4 sm:px-6 md:px-8 pt-8 md:pt-12">
+        {/* Main Hero Row */}
+        <div className="container mx-auto flex flex-col md:flex-row items-center justify-center md:gap-4 gap-8">
           {/* Left Content */}
+          <div>
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
+            initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="flex-1 text-center md:text-left"
+            className="text-center md:text-left flex flex-col items-center md:items-start"
           >
-            <h1 className="text-[2rem] sm:text-6xl md:text-5xl font-extrabold flex items-center gap-4 justify-center md:justify-start text-foreground dark:text-foreground">
+            <h1 className="text-[1.8rem] sm:text-4xl md:text-5xl font-extrabold flex items-center gap-2 justify-center md:justify-start text-foreground dark:text-foreground">
               HI THERE!{" "}
               <motion.span
                 className="inline-block"
@@ -29,7 +31,7 @@ export default function Hero() {
               </motion.span>
             </h1>
 
-            <p className="mt-6 text-[1rem] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary dark:text-primary leading-tight">
+            <p className="mt-1 text-[1.2rem] sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-primary dark:text-primary leading-tight">
               <Typewriter
                 words={["I'M NARENDAR BANOTHU", "FRONTEND DEVELOPER"]}
                 loop={true}
@@ -41,36 +43,38 @@ export default function Hero() {
               />
             </p>
           </motion.div>
-
+          </div>
           {/* Right Image */}
-          <div className="flex-1 flex justify-center mt-8 md:mt-0">
+          <div className="flex justify-center md:justify-start">
             <Image
               src={ImageAi}
               alt="Profile"
-              width={250}
-              height={250}
-              className="object-contain sm:w-[280px] md:w-[300px] lg:w-[330px]"
+              width={200}
+              height={200}
+              className="object-contain sm:w-[220px] md:w-[240px] lg:w-[260px]"
               priority
             />
           </div>
         </div>
 
         {/* Introduction & What I Do */}
-        <div className="max-w-4xl mx-auto text-center md:text-left space-y-6 mt-12 md:mt-20 px-4 sm:px-0">
+        <div className="max-w-4xl mx-auto text-center md:text-left space-y-5 mt-8 md:mt-12 px-4 sm:px-0">
           <SectionHeader eyebrow="let me introduce my self" />
           <p className="text-base sm:text-lg leading-relaxed">
             I fell in love with programming and I have at least learnt something, I think… 🤷‍♂️
           </p>
           <p className="text-base sm:text-lg leading-relaxed">
-            {`My field of Interest's are building new Web Technologies and Products and`} <br className="hidden sm:inline" />
+            {`My field of Interest's are building new Web Technologies and Products and`}{" "}
+            <br className="hidden sm:inline" />
             also in areas related to <strong>ReactJs, JavaScript, NextJs.</strong>
           </p>
           <p className="text-base sm:text-lg leading-relaxed">
-            Whenever possible, I also apply my passion for developing products with Modern <br className="hidden sm:inline" />
+            Whenever possible, I also apply my passion for developing products with Modern{" "}
+            <br className="hidden sm:inline" />
             <strong>Javascript Library and Frameworks</strong> like <strong>React.js and Next.js</strong>
           </p>
 
-          <div className="border-t border-gray-300 dark:border-gray-700 my-6 md:my-8"></div>
+          <div className="border-t border-gray-300 dark:border-gray-700 my-5 md:my-7"></div>
 
           <SectionHeader eyebrow="What I Do" />
           <ul className="list-disc list-inside space-y-2 sm:space-y-3 text-base sm:text-lg text-foreground dark:text-foreground">

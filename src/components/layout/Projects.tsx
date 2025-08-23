@@ -14,10 +14,10 @@ const technologies = [
   {
     img: image4,
     alt: "Lego Verse Module Pvt. Ltd. Logo",
-    title: "Frontend Developer",
+    title: "Ai Avatara",
     tagline: "Lego Verse Module Pvt. Ltd.",
     dates: "Aug 2023 – Present",
-    focusArea: "MERN Stack",
+    focusArea: "Frontend ",
     results: [
       { title: "Developed features for AI Avatara chatbot" },
       { title: "Designed UI/UX components" },
@@ -27,7 +27,7 @@ const technologies = [
   {
     img: image2,
     alt: "Iolar Technologies Pvt. Ltd. Logo",
-    title: "Frontend Developer",
+    title: "Mechanic in your Area",
     tagline: "Iolar Technologies Pvt. Ltd.",
     dates: "Dec 2022 – May 2023",
     focusArea: "Frontend",
@@ -43,7 +43,7 @@ const technologies = [
     title: "Flipkart Clone",
     tagline: "E-Commerce Platform",
     dates: "2023",
-    focusArea: "Full-Stack",
+    focusArea: "Frontend",
     results: [
       { title: "Role-based Buyer, Seller, Delivery portals" },
       { title: "MongoDB for centralized data & real-time sync" },
@@ -69,7 +69,7 @@ export default function Projects() {
   const { theme } = useTheme();
 
   return (
-    <section id="journey" className="pb-16 lg:py-24">
+    <section id="journey" className="pb-16 lg:py-24 flex justify-center">
       <div className="container">
         <SectionHeader
           eyebrow="My Journey"
@@ -80,7 +80,7 @@ export default function Projects() {
           {technologies.map((tech, index) => (
             <Card
               key={`${tech.title}-${index}`}
-              className="px-8 pt-8 pb-0 md:pt-12 md:px-10 lg:pt-16 lg:px-20 sticky"
+              className="px-8 pt-8 pb-0 md:pt-12 md:px-10 lg:pt-16 lg:px-20 sticky "
               style={{
                 top: `calc(64px + ${index * 40}px)`,
                 background:
