@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { Github, Instagram, Linkedin, Globe } from "lucide-react";
 import { useTheme } from "next-themes";
 
@@ -12,6 +13,13 @@ interface FooterProps {
 
 export default function Footer({ linkedin, github, instagram, naukari }: FooterProps) {
   const { theme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   const background = theme === "dark" ? "bg-gray-900" : "bg-white";
   const textColor = theme === "dark" ? "text-gray-100" : "text-gray-800";

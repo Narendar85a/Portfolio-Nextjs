@@ -1,5 +1,5 @@
 "use client";
-
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { CheckCircle } from "lucide-react";
 import { useTheme } from "next-themes";
@@ -67,6 +67,13 @@ const technologies = [
 
 export default function Projects() {
   const { theme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+useEffect(() => {
+  setMounted(true);
+}, []);
+
+if (!mounted) return null;
 
   return (
     <section id="journey" className="pb-16 lg:py-24 flex justify-center">
